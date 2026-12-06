@@ -1,0 +1,4 @@
+# Optional local semantic embeddings (requires PyTorch).
+# OutreachIQ automatically uses SentenceTransformer('all-MiniLM-L6-v2') when installed
+# and ENABLE_EMBEDDINGS=true, and seamlessly falls back to TF-IDF + weighted feature matching otherwise.
+sentence-transformers>=3.0.0
